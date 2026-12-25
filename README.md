@@ -164,7 +164,7 @@ I enjoy turning complex problems into simple and efficient solutions 🚀
 
 ## 🤝 Let's Connect
 
-- 📧 Email: fatimazahraelhansali@gmail.com  
+- 📧 Email: fatemezahraelhansali@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/fatima-ezzahrae-el-hansali  
 
 
